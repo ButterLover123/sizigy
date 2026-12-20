@@ -1,7 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { navItems } from '#lib/content.js';
-	import { siteConfig } from '#lib/site-config.js';
 
 	let menu: HTMLDetailsElement | undefined = $state();
 
@@ -23,18 +22,19 @@
 <header class="site-header">
 	<div class="wrap header-inner">
 		<a class="brand" href="/" onclick={closeMenu}>
-			<svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
-				<rect width="64" height="64" rx="16" fill="#0b1016"></rect>
-				<rect x="10" y="28" width="44" height="8" rx="4" fill="#8fd4de"></rect>
-				<rect x="16" y="40" width="32" height="4" rx="2" fill="#d4b483"></rect>
-				<circle cx="20" cy="20" r="3" fill="#f7fafc"></circle>
-				<circle cx="32" cy="18" r="3.5" fill="#8fd4de"></circle>
-				<circle cx="44" cy="20" r="3" fill="#d4b483"></circle>
-			</svg>
-			<span class="brand-text">
-				<span class="brand-name">{siteConfig.businessName}</span>
-				<span class="brand-tag">{siteConfig.alternateName}</span>
-			</span>
+			<picture>
+				<source
+					type="image/webp"
+					srcset="/images/sizigy-logo-header-1x.webp 1x, /images/sizigy-logo-header-2x.webp 2x, /images/sizigy-logo-header-4x.webp 4x"
+				/>
+				<img
+					class="brand-logo"
+					src="/images/sizigy-logo-transparent.png"
+					alt="Sizigy"
+					width="76"
+					height="48"
+				/>
+			</picture>
 		</a>
 
 		<nav class="nav-desktop" aria-label="Primary">
@@ -97,7 +97,7 @@
 		padding: 0.4rem 1rem 1rem;
 		border: 1px solid var(--line);
 		border-radius: 16px;
-		background: rgba(10, 13, 18, 0.98);
+		background: #000000;
 		box-shadow: var(--shadow);
 		display: none;
 	}

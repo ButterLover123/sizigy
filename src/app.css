@@ -1,5 +1,5 @@
 :root {
-	--bg: #07090d;
+	--bg: #000000;
 	--bg-elev: #0d1218;
 	--bg-card: #121821;
 	--bg-card-hover: #17202b;
@@ -18,7 +18,7 @@
 	--radius: 18px;
 	--radius-sm: 12px;
 	--max: 1120px;
-	--header-h: 74px;
+	--header-h: 80px;
 	--font: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
 	color-scheme: dark;
 }
@@ -45,10 +45,20 @@ body {
 }
 
 body {
+	background-color: #000000;
 	background-image:
-		radial-gradient(1200px 500px at 10% -10%, rgba(143, 212, 222, 0.12), transparent 55%),
-		radial-gradient(900px 420px at 100% 0%, rgba(212, 180, 131, 0.08), transparent 50%),
-		linear-gradient(180deg, #090c11 0%, var(--bg) 28%, #080b10 100%);
+		linear-gradient(180deg, rgba(0, 0, 0, 0.16) 0%, rgba(0, 0, 0, 0.28) 100%),
+		url("/images/sizigy-bg.jpg");
+	background-image:
+		linear-gradient(180deg, rgba(0, 0, 0, 0.16) 0%, rgba(0, 0, 0, 0.28) 100%),
+		image-set(
+			url("/images/sizigy-bg.avif") type("image/avif"),
+			url("/images/sizigy-bg.webp") type("image/webp"),
+			url("/images/sizigy-bg.jpg") type("image/jpeg")
+		);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
 	background-attachment: fixed;
 }
 
@@ -100,7 +110,7 @@ a:hover {
 	z-index: 40;
 	height: var(--header-h);
 	border-bottom: 1px solid var(--line);
-	background: rgba(7, 9, 13, 0.82);
+	background: rgba(0, 0, 0, 0.78);
 	backdrop-filter: blur(16px);
 }
 
@@ -125,30 +135,17 @@ a:hover {
 	color: var(--white);
 }
 
-.brand-mark {
-	width: 38px;
-	height: 38px;
+.brand picture,
+.brand-logo {
+	display: block;
 	flex: none;
 }
 
-.brand-text {
-	display: flex;
-	flex-direction: column;
-	line-height: 1.15;
-}
-
-.brand-name {
-	font-weight: 750;
-	letter-spacing: 0.08em;
-	text-transform: uppercase;
-	font-size: 0.98rem;
-}
-
-.brand-tag {
-	color: var(--faint);
-	font-size: 0.68rem;
-	letter-spacing: 0.01em;
-	max-width: 22ch;
+.brand-logo {
+	height: 48px;
+	width: auto;
+	max-width: min(168px, 48vw);
+	object-fit: contain;
 }
 
 .nav-desktop {
@@ -217,7 +214,7 @@ a:hover {
 .nav-mobile {
 	display: none;
 	border-bottom: 1px solid var(--line);
-	background: rgba(10, 13, 18, 0.96);
+	background: #000000;
 	padding: 0.75rem 0 1.1rem;
 }
 
@@ -617,7 +614,7 @@ a.card:hover {
 .site-footer {
 	border-top: 1px solid var(--line);
 	padding: 2.4rem 0 2rem;
-	background: #080b10;
+	background: rgba(0, 0, 0, 0.72);
 }
 
 .footer-grid {
@@ -746,6 +743,13 @@ a.card:hover {
 	color: var(--muted);
 }
 
+@media (max-width: 759px) {
+	body {
+		background-size: cover, 100% auto;
+		background-position: center, center 16vh;
+	}
+}
+
 @media (min-width: 760px) {
 	.grid-2 {
 		grid-template-columns: repeat(2, 1fr);
@@ -769,6 +773,11 @@ a.card:hover {
 		display: flex;
 	}
 
+	.brand-logo {
+		height: 52px;
+		max-width: 180px;
+	}
+
 	.menu-toggle,
 	.nav-mobile,
 	.nav-mobile.open,
@@ -785,10 +794,6 @@ a.card:hover {
 		align-items: end;
 	}
 
-	.brand-tag {
-		max-width: none;
-		white-space: nowrap;
-	}
 }
 
 @media (min-width: 1040px) {
