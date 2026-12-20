@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Sizigy PEVU mobile automotive lighting installation">
+	<rect width="1200" height="630" fill="#07090d"/>
+	<rect x="0" y="0" width="1200" height="630" fill="url(#g)"/>
+	<defs>
+		<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="#8fd4de" stop-opacity="0.16"/>
+			<stop offset="1" stop-color="#d4b483" stop-opacity="0.1"/>
+		</linearGradient>
+	</defs>
+	<text x="80" y="230" fill="#8fd4de" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" letter-spacing="4">SIZIGY PEVU</text>
+	<text x="80" y="280" fill="#d4b483" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22">Precision Electronics Vehicle Upfitting</text>
+	<text x="80" y="350" fill="#eef3f7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="700">Mobile automotive lighting</text>
+	<text x="80" y="410" fill="#b4c2ce" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28">Lawrence · Topeka · Kansas City Metro</text>
+	<rect x="80" y="450" width="420" height="6" rx="3" fill="#8fd4de"/>
+	<rect x="80" y="468" width="260" height="4" rx="2" fill="#d4b483"/>
+</svg>
