@@ -34,7 +34,7 @@ export const siteConfig = {
 	domain: 'https://sizigypevu.com',
 
 	/** Public email. Leave blank until a real inbox is ready. */
-	email: '',
+	email: 'sizigypevu@outlook.com',
 
 	/** Public phone number. Leave blank until a real number is ready. */
 	phone: '',
