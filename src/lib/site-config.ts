@@ -40,7 +40,7 @@ export const siteConfig = {
 	phone: '',
 
 	/** Full Instagram profile URL. Leave blank to hide the link. */
-	instagramUrl: '',
+	instagramUrl: 'https://www.instagram.com/sizigypevu/',
 
 	/** Full TikTok profile URL. Leave blank to hide the link. */
 	tiktokUrl: '',
